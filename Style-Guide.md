@@ -22,3 +22,16 @@ Example:
 * Copyright: This software follows GPL license.
 */ 
 ```
+
+###2.2 Short Comments
+Comments with just one line must begin the phrase with lowercase preceded of "//" e finish without markers.
+``` java
+// short comment model
+```
+
+###2.3 Long Comments
+Comments with more than one line must begin the phrase with lowercase and finish with "*/"
+``` java
+/*long comment model | long comment model | long comment model | long comment model | long comment model | long comment model |*/
+```
+
