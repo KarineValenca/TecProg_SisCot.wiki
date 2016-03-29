@@ -32,6 +32,22 @@ Comments with just one line must begin the phrase with lowercase preceded of "//
 ###2.3 Long Comments
 Comments with more than one line must begin the phrase with lowercase and finish with "*/"
 ``` java
-/*long comment model | long comment model | long comment model | long comment model | long comment model | long comment model |*/
+/*long comment model | long comment model | long comment model |
+long comment model | long comment model | long comment model |*/
 ```
 
+###2.4 Alert Comments
+Alert Comments are comments related to notifications that you want to inform the others programmers. It can be some issue that is not resolved, comments like "NOTHING TO DO", or problematic parts of the code. These comments must be written in upercase, following patterns of long or short comments.
+
+**Long**
+``` java
+/* COMMENT MODEL | COMMENT MODEL |COMMENT MODEL |COMMENT MODEL 
+|COMMENT MODEL |COMMENT MODEL |COMMENT MODEL |COMMENT MODEL | */
+
+```
+
+**Short**
+``` java
+// COMMENT MODEL
+
+```
