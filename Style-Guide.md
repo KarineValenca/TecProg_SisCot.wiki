@@ -1,14 +1,24 @@
-1. Introduction
+## 1. Introduction
 Aiming to reduce the effort in software development proccess and, consequently, maintenance activities, we developed this artifact to standardize the understading of the code. The development of this project is part of the course Programming Techniques from Faculty of Gama - Universidade de Brasília and has as resource 4 students. As the development will be individualized and the code will not be kept by only one person, the need of reduce the code dependency was identified.
 
-2. Comments
-2.1 Innitial Comments 
+##2. Comments
+###2.1 Innitial Comments 
+
 All files of code must init with a comment equals the comment below:
 
-'''java
+``` java
 /* 
 * Class name:
 * Purpose of class:   
 * Copyright: 
 */ 
-'''
+```
+
+Example:
+``` java
+/* 
+* Class name: AutenticationDAO.java
+* Purpose of class: This class allow a user to login in system.
+* Copyright: This software follows GPL license.
+*/ 
+```
