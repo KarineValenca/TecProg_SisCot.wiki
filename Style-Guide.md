@@ -110,6 +110,7 @@ System.out.println(((x * 42) + (z - 343) + (x % z)
     * Package statement
     * Import statement
     * Class statement
+
 Example:
 ``` java
 package model;
@@ -158,6 +159,7 @@ public class Blog {
 * The packages must be the first valid statement
 * The packages names are in lowercase and can not have special characters.
 * The package name must be in english.
+
 Example:
 ``` java
 src.controller
@@ -189,7 +191,10 @@ String name;
 * The constraints are written all in UPERCASE
 * The constraints must be written in english
 * When composed by two or more words the separation is made by a underscore (_)
+
 Example:
 ``` java
 TAX, AVERAGE_VALUE
 ```
+
+###4.6 Methods
