@@ -101,3 +101,24 @@ As general rule, a code line may not has more than 80 characters. Below, we have
 System.out.println(((x * 42) + (z - 343) + (x % z) 
                    + numberOfParsecs));
 ```
+
+##4. Nomenclature
+###4.1 Files
+* The file must have the same name that of the public class that contains it;
+* Files that hava more than 2000 characters must be avoided
+* The java language imposes the following code organization
+    * Package declaration
+    * Import statement
+    * Class declaration
+Example:
+``` java
+package model;
+
+import java.sql.Date;
+import java.util.ArrayList;
+import java.util.List;
+
+public class Blog {
+…
+}
+```
