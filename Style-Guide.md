@@ -91,3 +91,13 @@ A brank line must be used in the following cases:
 * Between logic blocks inside the method body.
 
 ###3.4 Length and Line Break
+As general rule, a code line may not has more than 80 characters. Below, we have some guidelines for line breaking:
+
+* Insert a line break after commas;
+* Use a line break before operators;
+* The new line is a lined with the beginning of the expression at the same level of the previous line. Example:
+``` java
+// example a line break
+System.out.println(((x * 42) + (z - 343) + (x % z) 
+                   + numberOfParsecs));
+```
