@@ -170,3 +170,16 @@ The class statement must be performed as below:
 * The class name is always in singular
 * The class name is in english
 * When the class name is composed, the separation between the words is made by upercase
+* The braces "{" are in the same line that the class statement
+
+###4.4 Variables (attributes)
+* The variables names must:
+    * Be in english
+    * Be short, but significant
+    * Be written in lowercase, but when the word is composed the separation between the words is made by upercase
+* The variables names with just one character must be avoided, except for temporary variables considered "disposable". Common names for temporary variables are i, j, k, m and n for integers and c, d and e for characters.
+* Only one variable declaration by line.
+``` java
+int size; 
+String name;
+```
