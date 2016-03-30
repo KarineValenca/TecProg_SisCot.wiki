@@ -153,3 +153,20 @@ public class Blog {
 	return idBlog;
     }
 ```
+
+###4.2 Packages
+* The packages must be the first valid statement
+* The packages names are in lowercase and can not have special characters.
+* The package name must be in english.
+Example:
+``` java
+src.controller
+```
+
+###4.3 Classes
+The class statement must be performed as below:
+* Start the name with upercase
+* The classes must be named as nouns
+* The class name is always in singular
+* The class name is in english
+* When the class name is composed, the separation between the words is made by upercase
