@@ -69,6 +69,18 @@ A blank space must be inserted after each comma in a list of parameters or at in
 ``` java
 public Product(String productName, double productPrice, Provider productProvider) {
 ```
+
+All binary operators are separated from the operands by a blank space, according the example below:
+``` java
+a += c + d;
+a = (a + b) / (d * c);
+```
+
+A cast must followed by a blank space:
+``` java
+aObject = (Type) object.getAttribute();
+```
+
 ###3.3 Brank Lines
 
 ###3.4 Length and Line Break
