@@ -198,3 +198,26 @@ TAX, AVERAGE_VALUE
 ```
 
 ###4.6 Methods
+* Constructors methods must be listed before static methods and instances
+* At method signature must not be spaces between the method name and the opening parentheses "("
+* The opening brace "{" must appear at the same line of method declaration with a blank space after ")"
+* The methods are grouped by funcionallity and not by the way of access or its condition (static or instance)
+* Acess methods to attributes begin with get or set and finalize with the variable name, the first letter of variable is upercase
+
+Example:
+``` java
+public String getName() {
+    return name;
+}
+
+public void setName(String name) {
+    this.name = name;
+}
+```
+
+* The method name must be in infinitive, representing method funcionality
+* Methods that returns booleans values begin with a verb in present
+* In method name doesn't use especial characters
+* The names can not be shorten
+
+Furthermore, all methods must contain a documentation hearder to provide enough information for understanding and correct use. The method function and why it do that is documented. After that, all parameters necessary are listed, their return and possible exceptions.
