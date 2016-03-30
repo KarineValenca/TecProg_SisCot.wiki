@@ -82,5 +82,12 @@ aObject = (Type) object.getAttribute();
 ```
 
 ###3.3 Brank Lines
+A brank line must be used in the following cases:
+
+* Between header comments blocks and package clause.
+* Between packagem clause and imports.
+* Between method declarations.
+* Between local variables of a methods and the first sentence.
+* Between logic blocks inside the method body.
 
 ###3.4 Length and Line Break
