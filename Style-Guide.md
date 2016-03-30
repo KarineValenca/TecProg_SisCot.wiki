@@ -52,5 +52,12 @@ Alert Comments are comments related to notifications that you want to inform the
 
 ```
 
-##3. Indent, Spacing, Brank Lines, Length, Line Break
+##3. Indent, Spacing, Brank Lines, Length and Line Break
 ###3.1 Indent
+The indentation should be done with four blank spaces or equivalent tab.
+
+###3.2 Spacing
+
+###3.3 Brank Lines
+
+###3.4 Length and Line Break
