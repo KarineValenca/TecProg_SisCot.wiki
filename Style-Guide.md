@@ -57,7 +57,18 @@ Alert Comments are comments related to notifications that you want to inform the
 The indentation should be done with four blank spaces or equivalent tab.
 
 ###3.2 Spacing
+The braces that start the body of a class, method or control structure must be in the same line of the parameters, separated from this one by a unique blank space.
+``` java
+public class InsertProduct extends HttpServlet {
 
+public void setProductName(String productName) {
+```
+
+A blank space must be inserted after each comma in a list of parameters or at initialising a array elements.
+
+``` java
+public Product(String productName, double productPrice, Provider productProvider) {
+```
 ###3.3 Brank Lines
 
 ###3.4 Length and Line Break
