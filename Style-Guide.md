@@ -107,9 +107,9 @@ System.out.println(((x * 42) + (z - 343) + (x % z)
 * The file must have the same name that of the public class that contains it;
 * Files that hava more than 2000 characters must be avoided
 * The java language imposes the following code organization
-    * Package declaration
+    * Package statement
     * Import statement
-    * Class declaration
+    * Class statement
 Example:
 ``` java
 package model;
@@ -121,4 +121,35 @@ import java.util.List;
 public class Blog {
 …
 }
+```
+* The sequency of statements in the files recommended is:
+    * Class comments
+    * Package statement
+    * Import statement
+    * Class statement
+    * Static variables
+    * Instance variables
+    * Constructors
+    * Methods
+
+Example:
+``` java
+package model;
+
+import java.sql.Date;
+import java.util.ArrayList;
+import java.util.List;
+
+public class Blog {
+	
+    private int idBlog;
+    private String titulo;
+    private String categoria;
+	
+    public Blog() {
+    }
+
+    public int getIdBlog() {
+	return idBlog;
+    }
 ```
