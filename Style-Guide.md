@@ -183,3 +183,13 @@ The class statement must be performed as below:
 int size; 
 String name;
 ```
+
+###4.5 Constraints
+* To define a constraint, this one must be labeled as static and final
+* The constraints are written all in UPERCASE
+* The constraints must be written in english
+* When composed by two or more words the separation is made by a underscore (_)
+Example:
+``` java
+TAX, AVERAGE_VALUE
+```
