@@ -221,3 +221,144 @@ public void setName(String name) {
 * The names can not be shorten
 
 Furthermore, all methods must contain a documentation hearder to provide enough information for understanding and correct use. The method function and why it do that is documented. After that, all parameters necessary are listed, their return and possible exceptions.
+
+
+##5. Import statement
+* You should use an Import statement as the following example:
+``` java
+import java.awt.peer.CanvasPeer;
+``` 
+
+
+##6. Commands
+
+###6.1 Control Structures: If Statements
+* It should be used with keys to avoid ambiguity in the scope of the command
+* There should be a blank space immediately after the 'if'
+* The operators '==' '<=', '> =', '<', '>', '!=' '&&', '||' They must have a blank space immediately to the right and left
+* After the parenthesis that closes the condition if there should be a blank space, followed by the key that unlocks the body's condition
+* The body of the 'if" should always come between the keys, even when composed of only one statement
+* When necessary the 'else if' or 'else', this should start on the line below the key that closes the body 'if', following the same standardization of 'if'
+
+Example:
+``` java
+if(wasDeleted) {
+    messageDeletedConfirmation = "Produto Excluído com Sucesso!";
+}
+else {
+    messageDeletedConfirmation = "Erro!";
+}
+```
+
+###6.2 Control Structures: While Statements
+* The 'While' you should follow the same standardization of 'if'
+
+Example:
+``` java
+while (teste.hasMoreElements()) {
+    currentProduct = teste.nextElement();
+    if...
+}
+```
+
+###6.3 Control Structures: Do-While Statements
+* The 'Do-While' you should follow the same standardization of 'if'
+
+Example:
+``` java
+do {
+    commands; 
+} while (condition);
+```
+
+###6.4 Control Structures: For Statements
+* The 'For' you should follow the same standardization of 'if'
+
+Example:
+``` java
+for (Product product : productList) {
+    String productName;
+    productName = product.getProductName();
+
+    String nameProduct;
+    nameProduct = request.getParameter(productName);    
+ 
+    if…
+}
+```
+
+###6.5 Control Structures: Switch Statements
+* The 'cases' and 'default' should be indented
+* Statements of each 'case' or 'default' , should be the next and indented line
+
+Example:
+``` java
+switch (wasAdd) {
+    case 0:
+        messageAddConfirmation = "Produto Não Foi Adicionado!";
+        break;
+    case 1:
+        messageAddConfirmation = "Produto adicionado";
+        break;
+    case 2:
+        messageAddConfirmation = "Nome do Produto em branco!";
+        break;
+    default:
+        messageAddConfirmation = "Valor inválido!";
+        break;
+}
+```
+
+
+##7. Exception handling
+*You should follow the examples:
+
+Example 01:
+``` java
+try {
+    // commands to be executed
+}
+catch(exception) {
+    // instruction exception
+}
+finally {
+    // instructions of finally
+}
+```
+
+Example 02:
+``` java
+try {
+    Connection connections = getConnections();
+    PreparedStatement pstm = connections.prepareStatement("INSERT INTO Publication (titlePublication, 
+                                                         categoryPublication, "+ "contentPublication, idBlog,
+                                                         notaPublication, statusPublication) VALUES  
+                                                         (?,?,?,?,0,false)");
+    pstm.setString(1, publicationCollaborative.getTitlePublication());
+    pstm.setString(2, publicationCollaborative.getCategoryPublication());
+    pstm.setString(3, publicationCollaborative.getContentPublication());
+    pstm.setInt(4, idBlog);
+    pstm.execute();
+    pstm.close();
+    connections.close();                    
+}
+catch(exception e) {
+    System.out.println("Erro adicionar Publicação Colaborativa");
+e.printStackTrace();
+}
+finally {
+    // instructions of finally
+}
+```
+
+##8. References
+
+Clean Code - A handbook of agile software craftsmanship (Robert C. Martin Series) 
+
+http://www.devmedia.com.br/convencoes-de-codigo-java/23871
+
+http://www.cin.ufpe.br/~phmb/ip/MaterialDeEnsino/PadraoDeCodificacaoJava.pdf
+
+http://www.oracle.com/technetwork/java/codeconventions-135099.html
+
+http://siep.ifpe.edu.br/anderson/blog/?page_id=950
