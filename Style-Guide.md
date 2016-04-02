@@ -78,7 +78,7 @@ a = (a + b) / (d * c);
 
 A cast must followed by a blank space:
 ``` java
-aObject = (Type) object.getAttribute();
+String providerName = (String) session.getAttribute("user");
 ```
 
 ###3.3 Brank Lines
