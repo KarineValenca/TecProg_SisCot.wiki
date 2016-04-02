@@ -238,7 +238,8 @@ import java.awt.peer.CanvasPeer;
 * The operators '==' '<=', '> =', '<', '>', '!=' '&&', '||' They must have a blank space immediately to the right and left
 * After the parenthesis that closes the condition if there should be a blank space, followed by the key that unlocks the body's condition
 * The body of the 'if" should always come between the keys, even when composed of only one statement
-* When necessary the 'else if' or 'else', this should start on the line below the key that closes the body 'if', following the same standardization of 'if'
+* The 'else' is mandatory 
+* The 'else if' or 'else', this should start on the line below the key that closes the body 'if', following the same standardization of 'if'
 
 Example:
 ``` java
