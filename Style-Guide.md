@@ -8,9 +8,9 @@ All files of code must init with a comment equals the comment below:
 
 ``` java
 /* 
-* Class name:
-* Purpose of class:   
-* Copyright: 
+ * Class name:
+ * Purpose of class:   
+ * Copyright: 
 */ 
 ```
 
