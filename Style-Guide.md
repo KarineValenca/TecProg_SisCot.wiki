@@ -3,24 +3,67 @@ Aiming to reduce the effort in software development proccess and, consequently, 
 
 ##2. Comments
 ###2.1 Innitial Comments 
+####2.1.1 Files
 
 All files of code must init with a comment equals the comment below:
 
 ``` java
-/* 
- * Class name:
- * Purpose of class:   
- * Copyright: 
-*/ 
+/** 
+* File name:
+* Purpose of file:   
+* Copyright: 
+**/ 
 ```
 
 Example:
 ``` java
-/* 
-* Class name: AutenticationDAO.java
-* Purpose of class: This class allow a user to login in system.
+/** 
+* File name: 
+* Purpose of file: 
 * Copyright: This software follows GPL license.
-*/ 
+**/ 
+```
+
+####2.1.2 Class
+
+All class of code must init with a comment equals the comment below:
+
+``` java
+/** 
+* Class name:
+* Purpose of class:   
+**/ 
+```
+
+Example:
+``` java
+/** 
+* Class name: 
+* Purpose of class:
+**/ 
+```
+
+####2.1.3 Method
+
+All mehtods of code must init with a comment equals the comment below:
+
+``` java
+/** 
+* Method name:
+* Purpose of method:   
+* @param:
+* @return:
+**/ 
+```
+
+Example:
+``` java
+/** 
+* Method name: 
+* Purpose of method:   
+* @param:
+* @return:
+**/ 
 ```
 
 ###2.2 Short Comments
