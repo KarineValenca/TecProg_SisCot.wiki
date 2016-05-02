@@ -18,9 +18,9 @@ All files of code must init with a comment equals the comment below:
 Example:
 ``` java
 /** 
-* File name: 
-* Purpose of file: 
-* Copyright: This software follows GPL license.
+* File name: DeleteProduct.java
+* Purpose of file: This file contains the DeleteProduct class and its methods.   
+* Copyright: Copyright: This software follows GPL license.
 **/ 
 ```
 
@@ -37,10 +37,10 @@ All class of code must init with a comment equals the comment below:
 
 Example:
 ``` java
-/** 
-* Class name: 
-* Purpose of class:
-**/ 
+/**
+* Class name: DeleteProdut.java
+* Purpose of class: This class is used to exclude a provider from database.
+**/
 ```
 
 ####2.1.3 Method
@@ -59,11 +59,12 @@ All mehtods of code must init with a comment equals the comment below:
 Example:
 ``` java
 /** 
-* Method name: 
-* Purpose of method:   
-* @param:
-* @return:
-**/ 
+* Method name: deleteProduct
+* Purpose of method: this method is used to delete a product from database.  
+* @param productName: this string gets the product name from the view.
+* @return wasDeleted: This boolean value is used to verify if the product 
+* was deleted.
+**/
 ```
 
 ###2.2 Short Comments
