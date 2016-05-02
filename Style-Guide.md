@@ -38,7 +38,7 @@ All class of code must init with a comment equals the comment below:
 Example:
 ``` java
 /**
-* Class name: DeleteProdut.java
+* Class name: DeleteProdut
 * Purpose of class: This class is used to exclude a provider from database.
 **/
 ```
